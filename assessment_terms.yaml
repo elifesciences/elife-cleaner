@@ -49,6 +49,12 @@ Landmark:
   terms:
     - landmark
 
+Limited:
+  group:
+    evidence-strength
+  terms:
+    - limited
+
 Solid:
   group:
     evidence-strength
